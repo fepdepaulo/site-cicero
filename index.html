@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cicero Forum Brasil</title>
+<meta name="claude:search" content="Site do Cicero Forum U.D., Brazil, unidade brasileira do Cicero's Circle, organização de Mestres Maçons dedicada à oratória, ao debate civilizado, ao improviso e à arte do brinde. Apresenta a missão, as práticas, a origem em Indianápolis, o emblema com Cícero e Rui Barbosa em 3D, um sorteador de temas de exercício e a chamada de fundadores. Visual claro de mármore, azul-marinho e ouro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal mas convidativo: uma tribuna aberta aos Irmãos
+   IDEA a tribuna romana: mármore claro, colunas, o medalhão de bronze dourado dos dois oradores, cartões de tema sobre o púlpito
+   PICTURE o emblema do Fórum girando como medalha em 3D sobre um pedestal de mármore
+   COLOUR mármore claro, azul-marinho do emblema, ouro; uma só paleta de dia
+   TYPE Cinzel (inscrições romanas) + Manrope
+   LAYOUT medalha à esquerda e chamada à direita no laptop; no celular título, medalha, botão */
+:root{color-scheme:light;--bg:#f4f1ea;--bg2:#ebe6db;--navy:#0f1b3d;--navy2:#1b2a57;--gold:#b98a2e;--gold2:#d9b25c;--ink:#141a2e;--mut:#55596a;--line:rgba(15,27,61,.14)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance;color:var(--navy)}
+p{margin:0 0 1em}
+.band{padding-block:clamp(48px,7vw,100px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.h2{font-size:clamp(30px,3.6vw,46px)}
+.lede{color:var(--mut);max-width:64ch;margin-top:14px;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--navy);transition:transform .2s,background .2s}
+.btn:hover,.btn:focus-visible{background:var(--navy2);transform:translateY(-2px);outline:none}
+.btn.ghost{background:transparent;color:var(--navy)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);text-decoration:none}
+.brand img{width:44px;height:44px;object-fit:contain}
+.brand b{font-family:Cinzel,Georgia,serif;font-weight:700;font-size:16px}
+.nav nav{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav nav a{color:var(--mut);text-decoration:none;font-size:15px;padding:10px 0;border-bottom:1px solid transparent}
+.nav nav a:hover,.nav nav a:focus-visible{color:var(--navy);border-color:var(--gold);outline:none}
+@media (max-width:760px){.nav nav{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+ <a class="brand" href="#topo"><img src="img/emblema.webp" alt="Emblema do Cicero Forum U.D., Brazil"><b>Cicero Forum · Brasil</b></a>
+ <nav aria-label="Seções"><a href="#pratica">O que fazemos</a><a href="#origem">Origem</a><a href="#tribuna">Tribuna</a><a href="#fundadores">Fundadores</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(90% 80% at 25% 45%,#ffffff 0%,var(--bg) 55%,var(--bg2) 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(15,27,61,.025) 0 1px,transparent 1px 14px),radial-gradient(60% 40% at 80% 10%,rgba(185,138,46,.10),transparent 70%);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,11fr) minmax(0,10fr);grid-template-areas:"st top" "st bot";column-gap:clamp(24px,5vw,72px);align-items:center}
+.stage{grid-area:st;position:relative;height:clamp(380px,44vw,580px);display:grid;place-items:center;perspective:1400px;touch-action:pan-y;cursor:grab}
+.stage::after{content:"";position:absolute;bottom:2%;width:56%;height:12%;border-radius:50%;background:linear-gradient(#fff,#e2dccf);box-shadow:0 18px 30px -12px rgba(15,27,61,.35),inset 0 -6px 0 rgba(15,27,61,.08)}
+.htop{grid-area:top;align-self:end}.hbot{grid-area:bot;align-self:start}
+.kicker{color:var(--gold);font-weight:700;margin:0 0 12px;font-size:16px}
+.hero h1{font-size:clamp(36px,4.8vw,62px)}
+.sub{font-family:Cinzel,Georgia,serif;color:var(--navy2);font-size:clamp(17px,1.6vw,20px);margin:16px 0 18px}
+.lead{font-size:clamp(17px,1.4vw,19px);color:#2c3247;max-width:50ch}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hint{position:absolute;bottom:-2px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--mut);white-space:nowrap;z-index:2}
+.coin .e{background:radial-gradient(circle,#0f1b3d 0 60%,#7a5a18 62%,#e6c272 68%,#8a6620 71%)!important}
+@media (max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "st" "bot"}.stage{height:360px}}
+</style>
+<section class="hero band" id="topo">
+ <div class="wrap hgrid">
+  <div class="stage" aria-label="Emblema do Cicero Forum U.D., Brazil, em 3D">
+   <div class="coin" data-src="img/emblema.webp" data-thick="20" data-alt="Emblema do Cicero Forum U.D., Brazil, com Cícero e Rui Barbosa frente a frente sob o compasso"></div>
+   <div class="hint">Arraste para girar o medalhão</div>
+  </div>
+  <div class="htop">
+   <p class="kicker">O Cicero's Circle chega ao Brasil</p>
+   <h1>Cicero Forum U.D. · Brazil</h1>
+   <p class="sub">Sabedoria pelo Discurso · Fraternidade pela Razão</p>
+  </div>
+  <div class="hbot">
+   <p class="lead">Um fórum para Mestres Maçons afiarem a mente e a voz: oratória, debate, improviso e a arte do brinde. Num tempo em que ficou fácil falar e difícil ouvir, reunimos homens de profissões, gerações e opiniões diferentes para falar com moderação, ouvir com paciência e divergir sem hostilidade.</p>
+   <div class="ctas"><a class="btn" href="#fundadores">Quero ser fundador</a><a class="btn ghost" href="#tribuna">Experimente um tema</a></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.mission{background:var(--navy);color:#eef0f7}
+.mission .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,64px);align-items:center}
+.mission h2{color:var(--gold2);font-size:clamp(26px,3vw,38px)}
+.mission p{font-size:clamp(18px,1.7vw,22px);line-height:1.55;margin:0;color:#eef0f7}
+.mission small{display:block;margin-top:16px;color:#b9c0d6;font-size:15px}
+@media (max-width:760px){.mission .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="mission band">
+ <div class="wrap">
+  <h2>Nossa missão</h2>
+  <div>
+   <p>Fortalecer os homens pela prática da palavra refletida, do debate civilizado e do convívio fraterno. O Fórum é o espaço em que os Irmãos ganham confiança, afiam a mente, trocam sabedoria e aprendem a falar e a ouvir com razão, comedimento e respeito.</p>
+   <small>Organização independente, composta por Mestres Maçons. Não é corpo de Grande Loja, não confere graus e não exerce autoridade maçônica.</small>
+  </div>
+ </div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.pr{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 22px;box-shadow:0 10px 30px -18px rgba(15,27,61,.35)}
+.pr svg{width:56px;height:56px;display:block;margin-bottom:14px}
+.pr h3{font-size:22px}
+.pr p{color:var(--mut);margin:8px 0 0}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:40px;border-top:2px solid var(--navy)}
+.bg{padding:18px 0;border-bottom:1px solid var(--line)}
+.bg b{display:block;font-family:Cinzel,Georgia,serif;color:var(--navy);font-size:17px}
+.bg span{color:var(--mut);font-size:15px}
+@media (max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.pgrid,.bgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pratica">
+ <div class="wrap">
+  <h2 class="h2">O que se faz em um Fórum</h2>
+  <p class="lede">O ambiente é fraterno e descontraído; o exercício é sério. É a Retórica, uma das Artes Liberais que a Maçonaria ensina a valorizar, praticada entre Irmãos.</p>
+  <div class="pgrid">
+   <article class="pr"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="14" y="26" width="28" height="24" rx="3" fill="#0f1b3d"/><rect x="10" y="22" width="36" height="6" rx="2" fill="#b98a2e"/><rect x="25" y="8" width="6" height="14" rx="3" fill="#b98a2e"/><circle cx="28" cy="8" r="5" fill="#0f1b3d"/></svg><h3>Oratória</h3><p>O discurso preparado, com começo, meio e fim.</p></article>
+   <article class="pr"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 12h24v16H16l-6 6v-6H6z" fill="#0f1b3d"/><path d="M50 24H28v16h12l6 6v-6h4z" fill="#b98a2e"/></svg><h3>Debate</h3><p>Defender ideias com civilidade e ouvir antes de responder.</p></article>
+   <article class="pr"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M30 4 14 32h12l-4 20 20-30H30z" fill="#b98a2e"/><path d="M30 4 14 32h12" fill="none" stroke="#0f1b3d" stroke-width="3" stroke-linejoin="round"/></svg><h3>Improviso</h3><p>Pensar em pé: um tema sorteado e poucos minutos para falar.</p></article>
+   <article class="pr"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M10 8h14l-2 14a5 5 0 0 1-10 0z" fill="#b98a2e"/><path d="M32 8h14l-2 14a5 5 0 0 1-10 0z" fill="#0f1b3d"/><rect x="16" y="26" width="2" height="18" fill="#b98a2e"/><rect x="38" y="26" width="2" height="18" fill="#0f1b3d"/><rect x="11" y="44" width="12" height="3" rx="1.5" fill="#b98a2e"/><rect x="33" y="44" width="12" height="3" rx="1.5" fill="#0f1b3d"/></svg><h3>O brinde</h3><p>A palavra breve e certeira à mesa, a serviço da fraternidade.</p></article>
+  </div>
+  <div class="bgrid">
+   <div class="bg"><b>Segurança para falar</b><span>Confiança, clareza, postura e pensamento organizado antes da fala.</span></div>
+   <div class="bg"><b>Melhor ritual</b><span>Quem comunica bem trabalha melhor o ritual e dirige melhor a Loja.</span></div>
+   <div class="bg"><b>Mentoria</b><span>Irmãos experientes orientam os mais novos.</span></div>
+   <div class="bg"><b>Debate sem briga</b><span>Defender ideias sem atacar quem pensa diferente.</span></div>
+   <div class="bg"><b>Estudo maçônico</b><span>Palestras e debates que pedem pesquisa e reflexão.</span></div>
+   <div class="bg"><b>Convívio</b><span>Mais um motivo para estar entre Irmãos.</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.orig{background:var(--bg2)}
+.ogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.or{position:relative;background:#fff;border-radius:22px;padding:28px;border:1px solid var(--line);overflow:hidden}
+.or .yr{font-family:Cinzel,Georgia,serif;color:var(--gold);font-weight:600;font-size:15px}
+.or h3{font-size:clamp(24px,2.4vw,30px);margin:6px 0 10px}
+.or p{color:#2c3247;margin:0}
+.or::after{content:attr(data-l);position:absolute;right:-6px;bottom:-30px;font-family:Cinzel,Georgia,serif;font-size:140px;font-weight:700;color:rgba(15,27,61,.05);line-height:1}
+.tlmini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.tm{border-left:3px solid var(--gold);padding:6px 0 6px 16px}
+.tm b{display:block;font-family:Cinzel,Georgia,serif;color:var(--navy)}
+.tm span{color:var(--mut);font-size:15px}
+@media (max-width:760px){.ogrid,.tlmini{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="orig band" id="origem">
+ <div class="wrap">
+  <h2 class="h2">Dois oradores, um emblema</h2>
+  <p class="lede">O emblema do Fórum no Brasil mantém o desenho do Forum No. 1 e põe frente a frente o orador de Roma e o orador do Brasil, sob o compasso.</p>
+  <div class="ogrid">
+   <article class="or" data-l="C"><div class="yr">106 a 43 a.C.</div><h3>Marco Túlio Cícero</h3><p>Advogado, cônsul e o maior orador de Roma. Para ele, o bom orador não é apenas quem fala bem: é o homem de bem que sabe falar.</p></article>
+   <article class="or" data-l="R"><div class="yr">1849 a 1923</div><h3>Rui Barbosa</h3><p>Jurista, senador e o grande orador do Brasil, a Águia de Haia.</p></article>
+  </div>
+  <div class="tlmini">
+   <div class="tm"><b>Indianápolis, EUA</b><span>Nasce o Cicero's Circle; o Forum No. 1 recebe sua carta constitutiva em 2026.</span></div>
+   <div class="tm"><b>Agora</b><span>O Cicero Forum U.D., Brazil recebe seus fundadores.</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.trib{background:linear-gradient(180deg,var(--bg),#fff);overflow:hidden}
+.tgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center}
+.deck{position:relative;height:clamp(300px,30vw,360px);perspective:1200px}
+.card{position:absolute;inset:0;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 24px 40px -22px rgba(15,27,61,.45);padding:28px;display:flex;flex-direction:column;transform-origin:50% 120%;transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .55s}
+.card.back1{transform:rotate(-5deg) translateY(10px);background:var(--navy);border-color:var(--navy)}
+.card.back2{transform:rotate(4deg) translateY(6px);background:#f7f2e6}
+.card .cat{display:inline-flex;align-self:flex-start;font-size:13px;font-weight:800;color:#fff;background:var(--navy);padding:5px 12px;border-radius:999px}
+.card .q{font-family:Cinzel,Georgia,serif;color:var(--navy);font-size:clamp(21px,2.2vw,27px);line-height:1.25;margin:20px 0 auto}
+.card .t{color:var(--gold);font-weight:700;font-size:15px;margin-top:16px}
+.card .brand2{position:absolute;right:22px;bottom:20px;font-family:Cinzel,Georgia,serif;font-size:13px;color:var(--mut)}
+.card.flip{transform:rotateY(-12deg) translateX(-30px);opacity:0}
+.tctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 15px Manrope,sans-serif;color:var(--navy);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chip:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+.timer{display:flex;align-items:center;gap:14px;margin-top:20px}
+.timer output{font-family:Cinzel,Georgia,serif;font-size:34px;color:var(--navy);font-variant-numeric:tabular-nums;min-width:3.2em}
+.note2{font-size:14px;color:var(--mut);margin-top:12px}
+@media (max-width:820px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="trib band" id="tribuna">
+ <div class="wrap tgrid">
+  <div>
+   <h2 class="h2">Suba à tribuna</h2>
+   <p class="lede">Sorteie um tema, como nos exercícios do Fórum, e tente falar no tempo indicado. Escolha uma categoria ou deixe a sorte decidir.</p>
+   <div class="tctl" role="group" aria-label="Categoria do tema" id="cats"></div>
+   <div class="tctl"><button class="btn" id="draw" type="button">Sortear tema</button></div>
+   <div class="timer"><output id="clock" aria-live="polite">3:00</output><button class="btn ghost" id="go" type="button">Iniciar cronômetro</button></div>
+   <p class="note2">Temas de exemplo, preparados para esta página.</p>
+  </div>
+  <div class="deck" aria-live="polite">
+   <div class="card back1" aria-hidden="true"></div>
+   <div class="card back2" aria-hidden="true"></div>
+   <div class="card" id="card"><span class="cat" id="ccat"></span><p class="q" id="cq"></p><span class="t" id="ct"></span><span class="brand2">Cicero Forum · Brasil</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.fund{background:var(--navy);color:#eef0f7}
+.fgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:start}
+.fund h2{color:#fff}
+.fund .lede{color:#c4cadc}
+.req{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
+.req li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
+.req b{font-family:Cinzel,Georgia,serif;color:var(--gold2);min-width:3.6em}
+.vert{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.vert span{border:1px solid rgba(217,178,92,.6);color:var(--gold2);border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+.price{border-radius:24px;padding:28px;background:linear-gradient(160deg,#1b2a57,#0b1430);border:1px solid rgba(217,178,92,.45)}
+.price .k{color:var(--gold2);font-weight:700}
+.price .v{font-family:Cinzel,Georgia,serif;font-size:clamp(48px,6vw,72px);color:#fff;line-height:1;margin:8px 0 14px}
+.price ul{margin:0 0 22px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.price li{padding-left:22px;position:relative;color:#dfe3ee}
+.price li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--gold2)}
+.price .btn{background:var(--gold2);border-color:var(--gold2);color:var(--navy);width:100%;justify-content:center}
+.price .btn:hover{background:#e6c272}
+.price small{display:block;margin-top:14px;color:#b9c0d6;font-size:14px;overflow-wrap:anywhere}
+@media (max-width:860px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="fund band" id="fundadores">
+ <div class="wrap fgrid">
+  <div>
+   <h2 class="h2">Chamada de fundadores</h2>
+   <p class="lede">No Brasil, faremos o mesmo caminho do Forum No. 1. Começamos sob dispensa e quem entra agora assina como fundador.</p>
+   <ul class="req">
+    <li><b>Quem</b><div>Somente Mestres Maçons regulares das três vertentes da Maçonaria no Brasil.<div class="vert"><span>GOB</span><span>CMSB</span><span>COMAB</span></div></div></li>
+    <li><b>U.D.</b><div>Under Dispensation: o Fórum trabalha sob dispensa até receber sua carta definitiva.</div></li>
+    <li><b>Oficiais</b><div>Mestre Orador, Primeiro Orador, Segundo Orador, Secretário-Tesoureiro e Capelão.</div></li>
+   </ul>
+  </div>
+  <aside class="price">
+   <div class="k">Inscrição de fundador</div>
+   <div class="v">US$ 60</div>
+   <ul><li>Fundação</li><li>Primeira anuidade</li><li>Certificado</li><li>Ritual</li></ul>
+   <a class="btn" href="https://fcc.vvv.app.br">Preencher a ficha de inscrição</a>
+   <small>Dúvidas por e-mail: <a href="mailto:info@ciceroforum.com.br" style="color:inherit">info@ciceroforum.com.br</a></small>
+  </aside>
+ </div>
+</section>
+
+<style>
+.foot{background:var(--bg)}
+.foot .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.foot .fb{display:flex;gap:16px;align-items:center}
+.foot img{width:76px;height:76px;object-fit:contain}
+.foot b{font-family:Cinzel,Georgia,serif;color:var(--navy);font-size:17px;display:block}
+.foot span{color:var(--mut);font-size:14px}
+.foot .m{font-family:Cinzel,Georgia,serif;color:var(--gold);font-size:19px}
+</style>
+<footer class="foot band">
+ <div class="wrap">
+  <div class="fb"><img src="img/emblema.webp" alt=""><div><b>Cicero Forum U.D. · Brazil</b><span>Sabedoria pelo Discurso, Fraternidade pela Razão.</span></div></div>
+  <div class="m">Verum · Bonum · Pulchrum</div>
+ </div>
+</footer>
+
+<script>
+{
+const P = [["Discussão maçônica", "3 a 5 minutos", "Que lição do grau de Aprendiz continua com você até hoje?"], ["Discussão maçônica", "3 a 5 minutos", "O que um bom Venerável Mestre aprende com o silêncio da Coluna do Norte?"], ["Filosofia", "3 a 5 minutos", "A sabedoria pode ser ensinada, ou só se conquista pela experiência?"], ["Filosofia", "3 a 5 minutos", "É possível ser bom orador sem ser homem de bem, como queria Cícero?"], ["Debate", "Preparo de 5 a 10 min; 3 a 5 min por lado", "A tradição deve ceder espaço à inovação na vida da Loja? Um Irmão defende, outro contesta."], ["Debate", "Preparo de 5 a 10 min; 3 a 5 min por lado", "A Loja deve gravar suas palestras e publicá-las? Um defende, outro contesta."], ["Brinde", "Até 2 minutos", "Proponha um brinde ao amigo que sempre atende quando você mais precisa."], ["Brinde", "Até 2 minutos", "Proponha um brinde aos Irmãos que ainda não chegaram à Loja: os candidatos de amanhã."], ["Improviso", "1 a 2 minutos", "Se pudesse jantar com uma figura histórica, quem escolheria, e por quê?"], ["Improviso", "1 a 2 minutos", "Descreva, sem preparo, o melhor conselho que já recebeu de um Irmão mais velho."]];
+const cats = ['Todas', ...new Set(P.map(p => p[0]))];
+let cur = 'Todas', last = -1;
+const box = document.getElementById('cats');
+box.innerHTML = cats.map(c => '<button type="button" class="chip" aria-pressed="' + (c === cur) + '">' + c + '</button>').join('');
+box.addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  cur = b.textContent; box.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  draw();
+});
+const card = document.getElementById('card'), cc = document.getElementById('ccat'), cq = document.getElementById('cq'), ct = document.getElementById('ct');
+const secsFor = t => /2 minutos/.test(t) ? 120 : /Preparo/.test(t) ? 300 : 180;
+let secs = 180, left = 180, iv = null;
+const clock = document.getElementById('clock'), go = document.getElementById('go');
+const fmt = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+function reset(){ clearInterval(iv); iv = null; left = secs; clock.textContent = fmt(left); go.textContent = 'Iniciar cronômetro'; }
+function show(i){ const p = P[i]; cc.textContent = p[0]; cq.textContent = p[2]; ct.textContent = 'Tempo: ' + p[1]; secs = secsFor(p[1]); reset(); }
+function draw(){
+  const pool = P.map((p, i) => i).filter(i => cur === 'Todas' || P[i][0] === cur);
+  let i = pool[Math.floor(Math.random() * pool.length)];
+  if (pool.length > 1) while (i === last) i = pool[Math.floor(Math.random() * pool.length)];
+  last = i;
+  card.classList.add('flip');
+  setTimeout(() => { show(i); card.classList.remove('flip'); }, 260);
+}
+document.getElementById('draw').addEventListener('click', draw);
+go.addEventListener('click', () => {
+  if (iv) { reset(); return; }
+  go.textContent = 'Zerar';
+  iv = setInterval(() => { left = Math.max(0, left - 1); clock.textContent = fmt(left); if (!left) { clearInterval(iv); iv = null; go.textContent = 'Recomeçar'; } }, 1000);
+});
+show(0); last = 0;
+}
+</script>
+<style>
+.j3d{position:relative;width:100%;height:100%;display:grid;place-items:center;transform-style:preserve-3d}
+.j3d .in{position:relative;height:92%;aspect-ratio:var(--ar,1);max-width:100%;transform-style:preserve-3d;will-change:transform}
+.j3d img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.j3d .gl{position:absolute;inset:0;pointer-events:none;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 46%,transparent 60%);background-size:260% 100%;background-position:var(--gp,120%) 0;mix-blend-mode:screen;transform:translateZ(1px)}
+.coin{position:relative;width:min(78%,440px);aspect-ratio:1;transform-style:preserve-3d;will-change:transform}
+.coin .f{position:absolute;inset:0;border-radius:50%;backface-visibility:hidden}
+.coin .f img{width:100%;height:100%;object-fit:contain}
+.coin .e{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#7a5a18 0 64%,#b8892f 66%,#f2d283 69%,#9a7224 71%)}
+</style>
+<script>
+{
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function build(el){
+  const src = el.dataset.src, depth = +el.dataset.depth || 8, ar = el.dataset.ar || 1;
+  el.style.setProperty('--ar', ar);
+  const inner = document.createElement('div'); inner.className = 'in';
+  for (let i = depth; i >= 1; i--) {
+    const im = new Image(); im.src = src; im.alt = '';
+    im.style.transform = 'translateZ(' + (-i) + 'px)';
+    im.style.filter = 'brightness(' + (0.28 + 0.3 * (1 - i / depth)).toFixed(2) + ') saturate(.8)';
+    inner.appendChild(im);
+  }
+  const front = new Image(); front.src = src; front.alt = el.dataset.alt || ''; inner.appendChild(front);
+  const gl = document.createElement('div'); gl.className = 'gl'; gl.style.setProperty('--m', 'url(' + src + ')'); inner.appendChild(gl);
+  el.appendChild(inner);
+  return inner;
+}
+function animate(el, inner, opts){
+  let tx = 0, ty = 0, rx = 0, ry = 0, hover = false, t0 = performance.now() * Math.random();
+  const amp = opts.amp || 22, sway = opts.sway || 14;
+  const zone = opts.zone || el;
+  zone.addEventListener('pointermove', e => {
+    const r = zone.getBoundingClientRect();
+    tx = ((e.clientX - r.left) / r.width - .5) * 2 * amp;
+    ty = -((e.clientY - r.top) / r.height - .5) * 2 * amp * .7;
+    hover = true;
+  });
+  zone.addEventListener('pointerleave', () => { hover = false; });
+  const tick = now => {
+    if (!hover) { const t = (now + t0) / 1000; tx = Math.sin(t * .55) * sway; ty = Math.sin(t * .8) * sway * .35; }
+    ry += (tx - ry) * .07; rx += (ty - rx) * .07;
+    inner.style.transform = 'rotateY(' + ry.toFixed(2) + 'deg) rotateX(' + rx.toFixed(2) + 'deg)';
+    const gl = inner.querySelector('.gl'); if (gl) gl.style.setProperty('--gp', (50 - ry * 3.2).toFixed(1) + '%');
+    requestAnimationFrame(tick);
+  };
+  if (RM) { inner.style.transform = 'rotateY(-10deg) rotateX(4deg)'; return; }
+  requestAnimationFrame(tick);
+}
+document.querySelectorAll('.j3d').forEach(el => {
+  const inner = build(el);
+  const zone = el.closest('.stage, .vit') || el;
+  animate(el, inner, {amp: +el.dataset.amp || 24, sway: +el.dataset.sway || 14, zone});
+});
+const coin = document.querySelector('.coin');
+if (coin) {
+  const T = +coin.dataset.thick || 20, src = coin.dataset.src;
+  for (let i = 0; i < T; i++) { const e = document.createElement('div'); e.className = 'e'; e.style.transform = 'translateZ(' + (i - T / 2 + .5) + 'px)'; coin.appendChild(e); }
+  const fr = document.createElement('div'); fr.className = 'f'; fr.style.transform = 'translateZ(' + (T / 2) + 'px)'; fr.innerHTML = '<img src="' + src + '" alt="' + (coin.dataset.alt || '') + '">';
+  const bk = document.createElement('div'); bk.className = 'f'; bk.style.transform = 'rotateY(180deg) translateZ(' + (T / 2) + 'px)'; bk.innerHTML = '<img src="' + src + '" alt="" style="filter:brightness(.8)">';
+  coin.append(fr, bk);
+  const stage = coin.closest('.stage');
+  let ang = -25, vel = .25, drag = false, lx = 0, tilt = 8;
+  stage.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; stage.setPointerCapture(e.pointerId); stage.style.cursor = 'grabbing'; });
+  stage.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - lx; lx = e.clientX; ang += dx * .6; vel = dx * .6; });
+  const up = () => { drag = false; stage.style.cursor = ''; };
+  stage.addEventListener('pointerup', up); stage.addEventListener('pointercancel', up);
+  const tick = () => {
+    if (!drag) { vel += (.25 - vel) * .02; ang += vel; }
+    coin.style.transform = 'rotateX(' + tilt + 'deg) rotateY(' + ang.toFixed(2) + 'deg)';
+    requestAnimationFrame(tick);
+  };
+  if (RM) coin.style.transform = 'rotateX(6deg) rotateY(-24deg)'; else requestAnimationFrame(tick);
+}
+}
+</script>
+</body>
+</html>
